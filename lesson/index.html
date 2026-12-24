@@ -588,6 +588,97 @@ footer a{color:var(--ink2)}
 @media (min-width:900px){.btn.glass{backdrop-filter:blur(10px)}}
 </style>
 
+<style data-polish>
+/* phone first: trail diary. kraft + paper, climbing rope as the sentence frame */
+:root{--mute:#696973;--kraft:url(../media/tx-kraft.webp);--pap:url(../media/tx-paper.webp);--out:cubic-bezier(.22,1,.36,1);
+  --torn:polygon(0 0,100% 0,100% 93%,96% 97%,91% 92%,86% 96%,80% 91%,74% 97%,68% 93%,61% 98%,55% 92%,49% 96%,42% 91%,36% 97%,29% 93%,23% 98%,17% 92%,11% 96%,5% 91%,0 96%)}
+.card.dark,.wt,.phone .msg.me{--mute:#A6A6B3}
+.bout{--mute:#A6A6B3}
+/* repairs */
+.lanes .kick svg{position:static;width:1em;height:1em;inset:auto}
+.pb-ge,.sp-ge{padding-bottom:.24em;margin-bottom:-.24em}
+.fl{padding-bottom:.2em;margin-bottom:-.2em}
+.conj .cj>*{min-height:48px;border-bottom:0;box-shadow:inset 0 -1px 0 var(--line)}
+.conj .cj button{cursor:pointer}
+.sf{padding:9px}
+.sf .art{min-height:0}
+.sf .lb{font-size:12px}
+.sf.back em{font-size:12.5px}
+/* textures */
+.wt{background:var(--kraft) 0 0/256px,var(--brown)}
+.wt .ascii{color:rgba(255,236,200,.07)}
+.th{background:var(--pap) 0 0/256px,var(--paper);box-shadow:0 18px 24px -18px rgba(0,0,0,.7);position:relative;border-radius:6px 6px 18px 6px}
+.threads{padding-top:20px;padding-bottom:26px}
+.th::before{content:'';position:absolute;left:50%;top:-13px;width:92px;height:26px;margin-left:-46px;rotate:-2.5deg;background:var(--pap) 0 0/128px,rgba(218,249,74,.86);clip-path:polygon(0 0,3% 25%,0 50%,3% 75%,0 100%,100% 100%,97% 75%,100% 50%,97% 25%,100% 0);z-index:1}
+.th:nth-child(2)::before{rotate:2deg}
+.hexc{background:var(--pap) 0 0/256px,var(--beige)}
+.hexgrid{background:var(--pap) 0 0/256px,#F8F5EE}
+.pc,.dx{background-image:var(--pap)!important;background-size:256px!important;box-shadow:0 14px 20px -18px rgba(60,45,20,.7)}
+.pc .ascii,.dx .ascii{display:none}
+.bro{background-image:var(--pap);background-size:256px}
+.bdet{background:var(--pap) 0 0/256px,#F7F2E6}
+/* photos printed in one ink on the card colour, torn along the lower edge */
+.ph-top{display:block;height:auto;object-fit:cover;clip-path:var(--torn)}
+.pc .ph-top{width:calc(100% + 40px);max-width:none;margin:-20px -20px 14px;aspect-ratio:2/1;filter:grayscale(1) contrast(1.15);mix-blend-mode:multiply}
+.conj .ph-top{width:calc(100% + 40px);max-width:none;margin:-20px -20px 16px;aspect-ratio:2/1}
+.ph-shift{overflow:clip}
+/* first screen */
+.stats{grid-template-columns:1fr 1fr;gap:8px}
+.st{aspect-ratio:auto;border-radius:99px;flex-direction:row;justify-content:flex-start;gap:10px;min-height:56px;padding:6px 18px;text-align:left;background:var(--pap) 0 0/256px,var(--bg2)}
+.st b{font-size:32px}.st span{font-size:14px;margin:0;color:var(--ink2)}
+.hchip{font-size:13px}.hfoot{font-size:15px}
+.btn{white-space:nowrap}
+.btn:active,.chip:active,.stamp:active,.bd:active,.sp-list li:active{scale:.97}
+.btn.sm{min-height:48px}
+.say{width:44px;height:44px}
+.axp button{padding:12px 14px}
+.ptin{padding:12px 14px}
+.seg button{min-height:40px}
+.kick{font-size:13px;letter-spacing:.08em}
+.tag2,.lanes .lk,.dx small,.trapc h3 small,.qrow .tg{font-size:12.5px}
+.tabs a{min-height:44px}
+.lanes .gapl,.hx-st span,.bdet small{font-size:13px}
+.steam{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.steam path{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;opacity:.75}
+.h1 .grad{position:relative}
+/* the frame as a rope between two carabiners */
+.stage{padding-bottom:96px;min-height:236px}
+.stage .brk{opacity:0}
+.stage .tag2.mid{bottom:4px}
+.rope{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.rope path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.rope .r0{stroke:#9B3F16;stroke-width:9}.rope .r1{stroke:#F07A3A;stroke-width:6.5}.rope .r2{stroke:#FFE2C9;stroke-width:6.5;stroke-dasharray:2.5 8;stroke-linecap:butt}
+.rope .cb{stroke:#23242C;stroke-width:4;fill:none}.rope .cg{stroke:#8C93A3;stroke-width:4}
+.rope .cs{stroke:#fff;stroke-width:1.2;opacity:.7}
+.rope .drop{stroke:#9B3F16;stroke-width:2;stroke-dasharray:3 4}
+/* answers */
+.it-x.good{background:#EEF8CF}.it-x.wrong{background:#FCEBE8}
+.exb .btn{min-height:52px}
+@media (max-width:759px){
+  .exb .btn.lime{grid-column:1/-1;order:-1}
+  .exb .btn:not(.lime):not(.full){grid-column:1/-1}
+  .cta .btn{width:100%;min-height:52px}.cta{width:100%}
+  .hin{padding-top:28px}
+  .serif-end mark{display:inline-block}
+}
+:where(a,button,input,[tabindex]):focus-visible{outline:3px solid var(--indigo);outline-offset:3px}
+@media (hover:hover){.btn:hover{translate:0 -2px}.say:hover{background:var(--lime);color:var(--ink)}.chip[href]:hover,.tabs a:hover{background:var(--lav2)}.cr:hover .ci{rotate:-6deg}.cr .ci{transition:rotate .25s var(--out)}}
+.btn{transition:scale .18s var(--out),translate .18s var(--out),background .2s}
+@media (min-width:900px){
+  .stats{grid-template-columns:repeat(4,150px);gap:12px}
+  .st{aspect-ratio:1;border-radius:50%;flex-direction:column;justify-content:center;text-align:center;gap:6px;padding:10px}
+  .st b{font-size:46px}.st span{font-size:13px;max-width:8.5em}
+  .stage{min-height:270px}
+  .pc .ph-top{margin:-20px -20px 14px}
+  .conj .ph-top{width:calc(100% + 56px);margin:-28px -28px 18px;aspect-ratio:5/2}
+  .btn.glass{backdrop-filter:none;background:rgba(20,26,32,.5)}
+}
+.aph em{display:inline-block}
+.pc.peach .ph-top{filter:grayscale(1) brightness(1.75) contrast(1.05)}
+.btn.glass{background:rgba(16,22,30,.62)}
+.hexc .sub{color:#655C4A}.bdet small{color:#756A54}
+@media (max-width:759px){.stampc{min-height:0}.stamps{margin-top:14px}.sf .lb small{display:none}}
+</style>
 </head>
 <body>
 
@@ -836,8 +927,8 @@ footer a{color:var(--ink2)}
       </div>
     </div>
     <div class="duo">
-      <div class="pc blue rv"><pre class="ascii" data-seed="4" aria-hidden="true"></pre><svg class="ic"><use href="#i-message-circle"/></svg><h3>Perfekt → говорим</h3><p>Разговоры, чаты, голосовые, письма друзьям. Даже если это было в 2010 году.</p></div>
-      <div class="pc peach rv"><pre class="ascii" data-seed="7" aria-hidden="true"></pre><svg class="ic"><use href="#i-book-open"/></svg><h3>Präteritum → пишем</h3><p>Книги, новости, сказки, официальные отчёты. Там, где рассказывают, а не болтают.</p></div>
+      <div class="pc blue rv"><img class="ph-top" src="../media/ph-talk.webp" width="700" height="394" alt="" aria-hidden="true" loading="lazy" decoding="async"><pre class="ascii" data-seed="4" aria-hidden="true"></pre><svg class="ic"><use href="#i-message-circle"/></svg><h3>Perfekt → говорим</h3><p>Разговоры, чаты, голосовые, письма друзьям. Даже если это было в 2010 году.</p></div>
+      <div class="pc peach rv"><img class="ph-top" src="../media/ph-books.webp" width="700" height="394" alt="" aria-hidden="true" loading="lazy" decoding="async"><pre class="ascii" data-seed="7" aria-hidden="true"></pre><svg class="ic"><use href="#i-book-open"/></svg><h3>Präteritum → пишем</h3><p>Книги, новости, сказки, официальные отчёты. Там, где рассказывают, а не болтают.</p></div>
       <div class="pc cream rv"><pre class="ascii" data-seed="9" aria-hidden="true"></pre><svg class="ic"><use href="#i-triangle-alert"/></svg><h3>Но!</h3><p>war, hatte, konnte, musste звучат и в разговоре. Короче же. Разберём в разделе 08.</p></div>
     </div>
   </div>
@@ -864,6 +955,7 @@ footer a{color:var(--ink2)}
         <div class="row"><button type="button" class="say light" id="bSay" data-say="Mein Freund hat Tennis gespielt." aria-label="Произнести"><svg class="ic"><use href="#i-volume-2"/></svg></button><span class="tr" id="bTr">Мой друг играл в теннис.</span></div>
       </div>
       <div class="card conj rv">
+        <img class="ph-top" src="../media/ph-hooks.webp" width="760" height="428" alt="" aria-hidden="true" loading="lazy" decoding="async">
         <p class="kick"><svg class="ic"><use href="#i-layers"/></svg>Помощники · настоящее время</p>
         <div class="cj" id="cj"></div>
         <p class="note">habe тут не «имею». bin тут не «есть». Это служебные крючки. Они держат рамку и не переводятся.</p>
@@ -1668,7 +1760,7 @@ function pkInit(){
     }).join('');
     var hx = $$('.hx', box);
     function layout(){
-      var W = box.clientWidth, cols = W < 520 ? 6 : W < 760 ? 8 : 9, hw = W / (cols + .5), hh = hw * 1.1547, step = hh * .75;
+      var W = box.clientWidth, cols = W < 520 ? 5 : W < 760 ? 8 : 9, hw = W / (cols + .5), hh = hw * 1.1547, step = hh * .75;
       hx.forEach(function(h, i){ var r = Math.floor(i / cols), c = i % cols; h.style.width = (hw - 3) + 'px'; h.style.height = (hh - 3) + 'px'; h.style.left = (c*hw + (r % 2 ? hw/2 : 0)) + 'px'; h.style.top = (r*step) + 'px'; });
       var rows = Math.ceil(hx.length / cols); box.style.height = ((rows - 1)*step + hh) + 'px';
     }
@@ -1788,5 +1880,87 @@ function pkInit(){
 if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', pkInit); else pkInit();
 </script>
 
+<script data-polish>
+(function(){
+  function go(){
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+  var G=window.gsap, calm=matchMedia('(prefers-reduced-motion: reduce)').matches, A=G&&!calm, NS='http://www.w3.org/2000/svg';
+  function mk(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+
+  /* rope frame: clip to the helper, run to the end, clip to the participle, sag under the middle */
+  var st=$('#stage');
+  if(st){
+    var svg=mk('svg',{'class':'rope','aria-hidden':'true'},st), wrap=mk('g',{},svg);
+    var drop=mk('path',{'class':'drop'},wrap), P=['r0','r1','r2'].map(function(c){return mk('path',{'class':c},wrap)});
+    function biner(){var g=mk('g',{},wrap),i=mk('g',{},g);
+      mk('path',{'class':'cb',d:'M-7 6 C-7 -2 7 -2 7 6 L7 22 C7 31 -7 31 -7 22'},i);mk('path',{'class':'cg',d:'M-7 22 L-7 6'},i);mk('path',{'class':'cs',d:'M7 9 L7 20'},i);return {g:g,i:i}}
+    var a=biner(), b=biner(), S=null, tl=null;
+    function measure(){
+      var p=st.getBoundingClientRect(), f=function(k){var r=$('.tk[data-k="'+k+'"]',st).getBoundingClientRect();return {x:r.left-p.left+r.width/2,y:r.bottom-p.top}};
+      var h=f('aux'),e=f('part'),o=f('obj'); S={x1:h.x,x2:e.x,y:h.y+1,xo:o.x,yo:o.y,sag:30,end:1,pull:0};
+    }
+    function draw(){
+      var y=S.y+25, x2=S.x1+(S.x2-S.x1)*S.end, yb=y+S.sag*4/3*S.end;
+      var d='M'+S.x1+' '+y+' C'+(S.x1+(x2-S.x1)*.25)+' '+yb+' '+(S.x1+(x2-S.x1)*.75)+' '+yb+' '+x2+' '+y;
+      P.forEach(function(p){p.setAttribute('d',d)});
+      a.g.setAttribute('transform','translate('+S.x1+' '+S.y+')'); b.g.setAttribute('transform','translate('+x2+' '+S.y+')');
+      drop.setAttribute('d','M'+S.xo+' '+(S.yo+4)+' L'+S.xo+' '+(y+S.sag-6));
+    }
+    function hide(){ if(tl){tl.kill();tl=null} wrap.style.display='none'; if(G) G.set($$('.tk',st),{clearProps:'y'}); }
+    function show(){
+      measure(); wrap.style.display=''; draw();
+      if(!A){drop.style.opacity=1;return}
+      G.set([a.i,b.i],{transformOrigin:'50% 0%'});
+      S.end=.02;S.sag=4;draw();
+      tl=G.timeline({onUpdate:draw});
+      tl.set(drop,{opacity:0}).set(b.i,{opacity:0})
+        .fromTo(a.i,{y:-16,rotation:-50,opacity:0},{y:0,rotation:0,opacity:1,duration:.5,ease:'back.out(2.2)'})
+        .to(S,{end:1,duration:.75,ease:'power2.inOut'},'>-.05')
+        .fromTo(b.i,{y:-16,rotation:50,opacity:0},{y:0,rotation:0,opacity:1,duration:.45,ease:'back.out(2.2)'},'>-.15')
+        .to(S,{sag:30,duration:1.1,ease:'elastic.out(1.1,.35)'},'<.1')
+        .to(drop,{opacity:1,duration:.3},'<.5');
+    }
+    hide();
+    var was=false;
+    new MutationObserver(function(){var on=st.classList.contains('framed'); if(on===was)return; was=on; on?show():hide()}).observe(st,{attributes:true,attributeFilter:['class']});
+    if(st.classList.contains('framed')){was=true;show()}
+    addEventListener('resize',function(){if(was){if(tl)tl.progress(1);measure();draw()}});
+  }
+
+  /* long verbs shrink to fit their hexagon instead of being cut */
+  function fit(){ $$('#hex .hx span').forEach(function(s){ s.style.fontSize=''; var w=s.clientWidth, n=s.scrollWidth; if(n>w+1) s.style.fontSize=Math.max(.72,w/n*.98)+'em'; s.style.textOverflow='clip'; s.style.overflow='visible'; }); }
+  if(document.fonts) document.fonts.ready.then(function(){setTimeout(fit,60)}); addEventListener('resize',function(){setTimeout(fit,80)});
+
+  /* reaction to a checked answer */
+  if(A) $$('.it-x').forEach(function(x){
+    new MutationObserver(function(){ if(!x.classList.contains('on')||x._k===x.className) {x._k=x.className;return} x._k=x.className;
+      G.fromTo(x,{y:12,opacity:0},{y:0,opacity:1,duration:.4,ease:'power3.out',clearProps:'transform,opacity'});
+      var row=$('.it-s',x.parentNode); if(row) x.classList.contains('good')?G.fromTo(row,{scale:.98},{scale:1,duration:.5,ease:'back.out(3)',clearProps:'transform'}):G.fromTo(row,{x:-7},{x:0,duration:.55,ease:'elastic.out(1.2,.3)',clearProps:'transform'});
+    }).observe(x,{attributes:true,attributeFilter:['class']});
+  });
+
+  if(!A) return;
+  /* steam over the words that are still warm */
+  var warm=$('.h1 .grad');
+  if(warm){
+    var host=$('.hcard'), sv=mk('svg',{'class':'steam','aria-hidden':'true'},host), r=warm.getClientRects(), l=r[r.length-1], hp=host.getBoundingClientRect(), sh=$('.hin'); host.insertBefore(sv,sh);
+    var x0=l.right-hp.left-16, y0=l.top-hp.top+12;
+    [0,13,26].forEach(function(dx,i){
+      var p=mk('path',{d:'M'+(x0+dx-13)+' '+y0+' q-8 -10 0 -20 t0 -20'},sv), L=p.getTotalLength();
+      G.set(p,{strokeDasharray:L,strokeDashoffset:L,opacity:0});
+      G.timeline({delay:1.1+i*.18,repeat:2,repeatDelay:.5}).to(p,{strokeDashoffset:0,opacity:.75,duration:.9,ease:'sine.out'}).to(p,{y:-14,opacity:0,duration:1,ease:'sine.in'});
+    });
+  }
+  /* photos drift inside their torn frames, notes settle under tape */
+  if(window.ScrollTrigger){
+    $$('.ph-top').forEach(function(im){ G.fromTo(im,{objectPosition:'50% 15%'},{objectPosition:'50% 85%',ease:'none',scrollTrigger:{trigger:im,start:'top bottom',end:'bottom top',scrub:true}}); });
+    G.fromTo('.th',{rotation:function(i){return [-4,3.5,-3][i]||0},y:36},{rotation:function(i){return innerWidth<900?0:[-.8,.6,-.5][i]||0},y:0,duration:.9,ease:'back.out(1.5)',stagger:.1,scrollTrigger:{trigger:'.threads',start:'top 88%',once:true}});
+  }
+  /* postmark tilt: a stamp follows the finger */
+  $$('.stamp').forEach(function(s){ s.addEventListener('pointerdown',function(e){var b=s.getBoundingClientRect(),k=(e.clientX-b.left)/b.width-.5; G.fromTo(s,{rotation:k*10},{rotation:0,duration:.9,ease:'elastic.out(1,.35)'})}); });
+  }
+  document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();
+})();
+</script>
 </body>
 </html>
